@@ -1,77 +1,75 @@
-class DSU {
-public:
-    vector<int> parent;
-    vector<int> size;
-
-    DSU(int n) {
-        parent.resize(n);
-        size.resize(n, 1);
-
-        for (int i = 0; i < n; i++) {
-            parent[i] = i;
-        }
-    }
-
-    int findParent(int node) {
-        if (parent[node] == node) {
-            return node;
-        }
-
-        return parent[node] = findParent(parent[node]);
-    }
-
-    void unionBySize(int u, int v) {
-        int pu = findParent(u);
-        int pv = findParent(v);
-
-        if (pu == pv) {
-            return;
-        }
-
-        if (size[pu] < size[pv]) {
-            parent[pu] = pv;
-            size[pv] += size[pu];
-        } else {
-            parent[pv] = pu;
-            size[pu] += size[pv];
-        }
-    }
-};
-
 class Solution {
+    class DS {
+        public:
+        vector<int> parent;
+        vector<int> size;
+        DS(int n) {
+            parent.resize(n+1);
+            size.resize(n+1 , 1);
+            for(int i = 0 ; i <= n ; i++) parent[i] = i;
+        }
+
+        int findParent(int u) {
+            if(parent[u] == u) return u;
+            return parent[u] = findParent(parent[u]);
+        }
+
+        bool unionsize(int u , int v) {
+            int ul_u = findParent(u);
+            int ul_v = findParent(v);
+
+            if(ul_u == ul_v) return false;
+
+            if(size[ul_u] > size[ul_v]) {
+                parent[ul_v] = ul_u;
+                size[ul_u] += size[ul_v];
+            } else {
+                parent[ul_u] = ul_v;
+                size[ul_v] += size[ul_u];
+            }
+            return true;
+        }
+    };
+
 public:
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
+
         int n = s.length();
 
-        DSU dsu(n);
+        DS ds(n);
 
-        for (auto& pair : pairs) {
-            dsu.unionBySize(pair[0], pair[1]);
+
+        for(auto it : pairs) {
+            ds.unionsize(it[0] , it[1]);
         }
 
-        unordered_map<int, vector<int>> components;
 
-        for (int i = 0; i < n; i++) {
-            int root = dsu.findParent(i);
-            components[root].push_back(i);
+        unordered_map<int, vector<int>> comp;
+
+        for(int i = 0 ; i < n ; i++) {
+            int ul = ds.findParent(i);
+            comp[ul].push_back(i);
         }
 
-        for (auto& component : components) {
-            vector<int> indices = component.second;
-            vector<char> chars;
 
-            for (int index : indices) {
-                chars.push_back(s[index]);
+
+  
+
+        for(auto it : comp) {
+            vector<int> indices = it.second , chars;
+
+            for(int i = 0 ; i < indices.size() ; i++) {
+                chars.push_back(s[indices[i]]);
             }
 
-            sort(indices.begin(), indices.end());
-            sort(chars.begin(), chars.end());
+            sort(indices.begin() , indices.end());
+            sort(chars.begin() , chars.end());
 
-            for (int j = 0; j < indices.size(); j++) {
-                s[indices[j]] = chars[j];
+            for(int i = 0 ; i < indices.size() ; i++) {
+                s[indices[i]] = chars[i];
             }
         }
-
         return s;
+        
     }
 };
