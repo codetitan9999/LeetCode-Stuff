@@ -15,7 +15,6 @@ public:
     double minmaxGasDist(vector<int>& stations, int k) {
 
         double low = 0 , high = stations[stations.size() -1] - stations[0];
-        double ans = 0.0;
 
         while((high-low) > 1e-6) {
 
@@ -26,11 +25,10 @@ public:
             if(cnt > k) {
                 low = mid;
             } else {
-                ans = mid;
                 high = mid;
             }
         }
-        return ans;
+        return high;
         
     }
 };
