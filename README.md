@@ -342,6 +342,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1129-shortest-path-with-alternating-colors](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1245-tree-diameter](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1245-tree-diameter/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -710,6 +711,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1110-delete-nodes-and-return-forest](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1110-delete-nodes-and-return-forest/) | Medium |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1214-two-sum-bsts](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1214-two-sum-bsts/) | Medium |
 | [1245-tree-diameter](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1245-tree-diameter/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -828,6 +830,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1135-connecting-cities-with-minimum-cost](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
 | [1136-parallel-courses](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1136-parallel-courses/) | Medium |
 | [1168-optimize-water-distribution-in-a-village](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1168-optimize-water-distribution-in-a-village/) | Hard |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1245-tree-diameter](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1245-tree-diameter/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
@@ -1353,6 +1356,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0851-loud-and-rich](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0851-loud-and-rich/) | Medium |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1136-parallel-courses](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1136-parallel-courses/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1245-tree-diameter](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1245-tree-diameter/) | Medium |
 | [1462-course-schedule-iv](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1462-course-schedule-iv/) | Medium |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1786-number-of-restricted-paths-from-first-to-last-node/) | Medium |
@@ -2172,6 +2176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0444-sequence-reconstruction](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0444-sequence-reconstruction/) | Medium |
 | [0851-loud-and-rich](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0851-loud-and-rich/) | Medium |
 | [1136-parallel-courses](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1136-parallel-courses/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
