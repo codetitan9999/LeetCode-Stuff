@@ -21,3 +21,6 @@ public:
         return water;
     }
 };
+
+
+//think of two people standing , one on left and other on right , and for them they are only concerned about their side , they check which side has smaller maximum and calculate the answer for themselves
