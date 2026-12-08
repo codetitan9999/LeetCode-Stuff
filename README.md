@@ -206,6 +206,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2101-detonate-the-maximum-bombs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2127-maximum-employees-to-be-invited-to-a-meeting/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2256-minimum-average-difference/) | Medium |
@@ -526,6 +527,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1942-the-number-of-the-smallest-unoccupied-chair/) | Medium |
 | [2013-detect-squares](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2013-detect-squares/) | Medium |
 | [2080-range-frequency-queries](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2080-range-frequency-queries/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2368-reachable-nodes-with-restrictions](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2368-reachable-nodes-with-restrictions/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -641,6 +643,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1974-minimum-time-to-type-word-using-special-typewriter/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -875,6 +878,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2101-detonate-the-maximum-bombs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2127-maximum-employees-to-be-invited-to-a-meeting/) | Hard |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2204-distance-to-a-cycle-in-undirected-graph/) | Hard |
@@ -1397,6 +1401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1786-number-of-restricted-paths-from-first-to-last-node/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2050-parallel-courses-iii/) | Hard |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2127-maximum-employees-to-be-invited-to-a-meeting/) | Hard |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2204-distance-to-a-cycle-in-undirected-graph/) | Hard |
@@ -2235,6 +2240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0851-loud-and-rich](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0851-loud-and-rich/) | Medium |
 | [1136-parallel-courses](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1136-parallel-courses/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
