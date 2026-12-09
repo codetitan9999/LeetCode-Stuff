@@ -123,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1140-stone-game-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1140-stone-game-ii/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1187-make-array-strictly-increasing](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1187-make-array-strictly-increasing/) | Hard |
 | [1196-how-many-apples-can-you-put-into-the-basket](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1196-how-many-apples-can-you-put-into-the-basket/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -969,6 +970,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1140-stone-game-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1140-stone-game-ii/) | Medium |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1155-number-of-dice-rolls-with-target-sum/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1162-as-far-from-land-as-possible/) | Medium |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1187-make-array-strictly-increasing](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1187-make-array-strictly-increasing/) | Hard |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1218-longest-arithmetic-subsequence-of-given-difference/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
