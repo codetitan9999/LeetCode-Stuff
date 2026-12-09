@@ -7,14 +7,8 @@ public:
         int ans = 1;
 
         for(auto x : arr) {
-            int prev = x - d;
-
-            if(mp.count(prev)) {
-                ans = max(ans , mp[prev] +1);
-                mp[x] = mp[prev] +1;
-            } else {
-                mp[x] = 1;
-            }
+            mp[x] = 1+ mp[x-d];
+            ans = max(ans , mp[x]);
         }
         return ans;
         
