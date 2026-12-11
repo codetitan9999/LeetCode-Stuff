@@ -516,6 +516,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1218-longest-arithmetic-subsequence-of-given-difference/) | Medium |
+| [1244-design-a-leaderboard](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -1528,6 +1529,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1196-how-many-apples-can-you-put-into-the-basket](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1196-how-many-apples-can-you-put-into-the-basket/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1244-design-a-leaderboard](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
@@ -1738,6 +1740,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0703-kth-largest-element-in-a-stream](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0901-online-stock-span](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0901-online-stock-span/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1244-design-a-leaderboard](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1244-design-a-leaderboard/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1586-binary-search-tree-iterator-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1586-binary-search-tree-iterator-ii/) | Medium |
