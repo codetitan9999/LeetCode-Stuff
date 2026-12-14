@@ -2,7 +2,7 @@ class Solution {
 public:
     bool check(char a , char b) {
         if(a == b) return false;
-        if(tolower(a) == b || tolower(b) == a) return true;
+        if((a^32) == b) return true;
 
         return false;
     }
