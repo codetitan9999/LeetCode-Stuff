@@ -1,51 +1,33 @@
+
 class Solution {
 public:
     int maximumScore(vector<int>& nums, int k) {
         int n = nums.size();
 
-        vector<int> prev(n, -1);
-        vector<int> next(n, n);
+        int left = k, right = k;
+        int mini = nums[k];
+        int ans = nums[k];
 
-        stack<int> st;
+        while (left > 0 || right < n - 1) {
 
-        for (int i = 0; i < n; i++) {
-            while (!st.empty() &&
-                   nums[st.top()] >= nums[i]) {
-                st.pop();
+            if (left == 0) {
+                right++;
+            }
+            else if (right == n - 1) {
+                left--;
+            }
+            else if (nums[left - 1] > nums[right + 1]) {
+                left--;
+            }
+            else {
+                right++;
             }
 
-            if (!st.empty())
-                prev[i] = st.top();
+            mini = min(mini, min(nums[left], nums[right]));
 
-            st.push(i);
-        }
-
-        while (!st.empty()) st.pop();
-
-        for (int i = n - 1; i >= 0; i--) {
-            while (!st.empty() &&
-                   nums[st.top()] >= nums[i]) {
-                st.pop();
-            }
-
-            if (!st.empty())
-                next[i] = st.top();
-
-            st.push(i);
-        }
-
-        int ans = 0;
-
-        for (int i = 0; i < n; i++) {
-            if (prev[i] < k && k < next[i]) {
-                int width = next[i] - prev[i] - 1;
-
-                ans = max(ans, nums[i] * width);
-            }
+            ans = max(ans, mini * (right - left + 1));
         }
 
         return ans;
     }
 };
-
-
