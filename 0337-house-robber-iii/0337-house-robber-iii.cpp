@@ -11,20 +11,23 @@
  */
 class Solution {
 public:
-    int f(TreeNode* root , bool cond , map<pair<TreeNode*, bool>,  int> & dp) {
-        if(!root) return 0;
-        if(dp.count({root , cond})) return dp[{root,cond}];
-        int nt = f(root->left , true, dp) + f(root->right , true, dp);
-        int t = -1e9;
-        if(cond) {
-            t = root->val + f(root->left , false, dp) + f(root->right , false , dp);
-        }
-        return dp[{root, cond}] = max(t , nt);
+    pair<int,int> f(TreeNode* root) {
+        if(!root) return {0, 0}; //p , np
+
+        auto left = f(root->left);
+        auto right = f(root->right);
+
+        //two options
+        //pick
+        int pick = root->val + left.second + right.second;
+
+        int notpick = 0 + max(left.first , left.second) + max(right.first , right.second);
+
+        return {pick , notpick};
     }
     int rob(TreeNode* root) {
-        if(!root) return 0;
-        map<pair<TreeNode*, bool> , int> dp;
-        return f(root , true, dp);
+        auto ans = f(root);
+        return max(ans.first , ans.second);
         
     }
 };
