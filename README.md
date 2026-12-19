@@ -639,6 +639,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0474-ones-and-zeroes](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0499-the-maze-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0499-the-maze-iii/) | Hard |
 | [0536-construct-binary-tree-from-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0556-next-greater-element-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0647-palindromic-substrings/) | Medium |
@@ -1503,6 +1504,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0277-find-the-celebrity](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0277-find-the-celebrity/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0443-string-compression](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0443-string-compression/) | Medium |
+| [0556-next-greater-element-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0567-permutation-in-string/) | Medium |
 | [0611-valid-triangle-number](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0611-valid-triangle-number/) | Medium |
@@ -1647,6 +1649,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0486-predict-the-winner/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0556-next-greater-element-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0593-valid-square](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0593-valid-square/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0633-sum-of-square-numbers/) | Medium |
