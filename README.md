@@ -113,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0983-minimum-cost-for-tickets](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [0986-interval-list-intersections](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0986-interval-list-intersections/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1014-best-sightseeing-pair](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1014-best-sightseeing-pair/) | Medium |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1031-maximum-sum-of-two-non-overlapping-subarrays/) | Medium |
 | [1034-coloring-a-border](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1034-coloring-a-border/) | Medium |
@@ -531,6 +532,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0974-subarray-sums-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0981-time-based-key-value-store/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1016-binary-string-with-substrings-representing-1-to-n/) | Medium |
 | [1079-letter-tile-possibilities](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1086-high-five](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1086-high-five/) | Easy |
@@ -1169,6 +1171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0767-reorganize-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0767-reorganize-string/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1079-letter-tile-possibilities](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
