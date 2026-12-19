@@ -228,6 +228,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2101-detonate-the-maximum-bombs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2127-maximum-employees-to-be-invited-to-a-meeting/) | Hard |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2256-minimum-average-difference/) | Medium |
 | [2258-escape-the-spreading-fire](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2258-escape-the-spreading-fire/) | Hard |
@@ -571,6 +572,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2013-detect-squares](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2013-detect-squares/) | Medium |
 | [2080-range-frequency-queries](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2080-range-frequency-queries/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2364-count-number-of-bad-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2364-count-number-of-bad-pairs/) | Medium |
@@ -1180,6 +1182,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2013-detect-squares](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2013-detect-squares/) | Medium |
 | [2029-stone-game-ix](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2029-stone-game-ix/) | Medium |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2364-count-number-of-bad-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
@@ -1694,6 +1697,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2029-stone-game-ix/) | Medium |
 | [2101-detonate-the-maximum-bombs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [2364-count-number-of-bad-pairs](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2409-count-days-spent-together](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2409-count-days-spent-together/) | Easy |
 | [2597-the-number-of-beautiful-subsets](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
@@ -2093,6 +2097,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -2488,10 +2493,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1201-ugly-number-iii/) | Medium |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1201-ugly-number-iii/) | Medium |
+| [2183-count-array-pairs-divisible-by-k](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2183-count-array-pairs-divisible-by-k/) | Hard |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
