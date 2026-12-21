@@ -51,16 +51,17 @@ public:
             ds.ubs(u , v);
         }    
 
-        unordered_map<int , set<int>> st;
+        unordered_map<int , int> st;
 
         for(int i = 0 ; i < 26 ; i++) {
-            st[ds.findPar(i)].insert(i);
+            int ul_p = ds.findPar(i);
+            if(!st.count(ul_p)) {
+                st[ul_p] = i;
+            }
         } 
 
         for(int i = 0 ; i < baseStr.length() ; i++) {
-            int root = ds.findPar(baseStr[i]- 'a');
-            set<int> k = st[root];
-            baseStr[i] = 'a' + (*k.begin());
+            baseStr[i] = 'a' + st[ds.findPar(baseStr[i]-'a')];
         }
         return baseStr;       
     }
