@@ -265,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2799-count-complete-subarrays-in-an-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [2845-count-of-interesting-subarrays](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2845-count-of-interesting-subarrays/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
@@ -594,6 +595,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2597-the-number-of-beautiful-subsets](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2597-the-number-of-beautiful-subsets/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
+| [2845-count-of-interesting-subarrays](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2845-count-of-interesting-subarrays/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
@@ -1417,6 +1419,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2256-minimum-average-difference](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2256-minimum-average-difference/) | Medium |
 | [2381-shifting-letters-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2381-shifting-letters-ii/) | Medium |
+| [2845-count-of-interesting-subarrays](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2845-count-of-interesting-subarrays/) | Medium |
 | [3026-maximum-good-subarray-sum](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3026-maximum-good-subarray-sum/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3355-zero-array-transformation-i](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3355-zero-array-transformation-i/) | Medium |
