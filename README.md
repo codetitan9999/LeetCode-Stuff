@@ -253,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2462-total-cost-to-hire-k-workers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2473-minimum-cost-to-buy-apples](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
+| [2534-time-taken-to-cross-the-door](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2534-time-taken-to-cross-the-door/) | Hard |
 | [2542-maximum-subsequence-score](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2560-house-robber-iv](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2560-house-robber-iv/) | Medium |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2576-find-the-maximum-number-of-marked-indices/) | Medium |
@@ -1990,6 +1991,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2380-time-needed-to-rearrange-a-binary-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2380-time-needed-to-rearrange-a-binary-string/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2462-total-cost-to-hire-k-workers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
+| [2534-time-taken-to-cross-the-door](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2534-time-taken-to-cross-the-door/) | Hard |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3066-minimum-operations-to-exceed-threshold-value-ii/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -2315,6 +2317,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [2534-time-taken-to-cross-the-door](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2534-time-taken-to-cross-the-door/) | Hard |
 | [2762-continuous-subarrays](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/2762-continuous-subarrays/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Longest Increasing Subsequence
