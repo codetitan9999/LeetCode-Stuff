@@ -1,43 +1,47 @@
 class DetectSquares {
 public:
-    unordered_map<int, vector<int>> mp;
-    int freq[1001][1001] = {};
+    map<pair<int, int>, int> mp;
 
     DetectSquares() {
     }
 
     void add(vector<int> point) {
-        int x = point[0];
-        int y = point[1];
+        mp[{point[0], point[1]}]++;
+    }
 
-        mp[y].push_back(x);
-        freq[x][y]++;
+    int getFreq(int x, int y) {
+        auto it = mp.find({x, y});
+
+        if(it == mp.end())
+            return 0;
+
+        return it->second;
     }
 
     int count(vector<int> point) {
+
         int x1 = point[0];
         int y1 = point[1];
 
         int ans = 0;
 
-        for (int x2 : mp[y1]) {
+        for(auto& it : mp) {
 
-            if (x1 == x2)
+            int x2 = it.first.first;
+            int y2 = it.first.second;
+            int freq = it.second;
+
+            // Validate diagonal of a square
+            if(x1 == x2 || y1 == y2)
                 continue;
 
-            int d = abs(x2 - x1);
+            if(abs(x2 - x1) != abs(y2 - y1))
+                continue;
 
-            // Square above
-            if (y1 + d <= 1000) {
-                ans += freq[x1][y1 + d] *
-                       freq[x2][y1 + d];
-            }
-
-            // Square below
-            if (y1 - d >= 0) {
-                ans += freq[x1][y1 - d] *
-                       freq[x2][y1 - d];
-            }
+            // Count all possible combinations
+            ans += freq *
+                   getFreq(x1, y2) *
+                   getFreq(x2, y1);
         }
 
         return ans;
