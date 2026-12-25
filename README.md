@@ -363,6 +363,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0623-add-one-row-to-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0655-print-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0655-print-binary-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0685-redundant-connection-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0685-redundant-connection-ii/) | Hard |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0752-open-the-lock](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0752-open-the-lock/) | Medium |
@@ -792,6 +793,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0655-print-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0655-print-binary-tree/) | Medium |
 | [0666-path-sum-iv](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0666-path-sum-iv/) | Medium |
 | [0669-trim-a-binary-search-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0669-trim-a-binary-search-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0685-redundant-connection-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0685-redundant-connection-ii/) | Hard |
 | [0687-longest-univalue-path](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0687-longest-univalue-path/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
@@ -1722,6 +1724,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0593-valid-square](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0593-valid-square/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0836-rectangle-overlap](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0877-stone-game/) | Medium |
@@ -1831,6 +1834,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0260-single-number-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0260-single-number-iii/) | Medium |
 | [0465-optimal-account-balancing](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0465-optimal-account-balancing/) | Hard |
 | [0491-non-decreasing-subsequences](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0491-non-decreasing-subsequences/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0784-letter-case-permutation](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0784-letter-case-permutation/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
