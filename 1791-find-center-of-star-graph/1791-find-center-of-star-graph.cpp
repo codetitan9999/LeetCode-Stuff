@@ -1,9 +1,16 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        if(edges[0][0]==edges[1][0]||edges[0][0]==edges[1][1])
-            return edges[0][0];
-        else
-            return edges[0][1];
+        vector<int> indegree(edges.size()+2 , 0);
+
+        for(auto it : edges) {
+            indegree[it[1]]++;
+            indegree[it[0]]++;
+        }
+
+        for(int i = 0 ; i < indegree.size() ; i++) {
+            if(indegree[i] == edges.size()) return i;
+        }
+        return 1;
     }
 };
