@@ -583,6 +583,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1695-maximum-erasure-value](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1713-minimum-operations-to-make-a-subsequence](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1713-minimum-operations-to-make-a-subsequence/) | Hard |
 | [1740-find-distance-in-a-binary-tree](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1814-count-nice-pairs-in-an-array](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1857-largest-color-value-in-a-directed-graph/) | Hard |
@@ -715,6 +716,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1544-make-the-string-great](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1544-make-the-string-great/) | Easy |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1593-split-a-string-into-the-max-number-of-unique-substrings/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/codetitan9999/LeetCode-Stuff/tree/main/1844-replace-all-digits-with-characters/) | Easy |
